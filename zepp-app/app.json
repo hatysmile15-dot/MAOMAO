@@ -1,0 +1,102 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1094825,
+    "appName": "BandNav",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "BandNav Community",
+    "description": "Chỉ đường Google Maps từng bước (BandNav) cho Amazfit Active 3 Premium"
+  },
+  "permissions": [
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "4.2.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "active-3-premium": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "name": "active-3-premium-cn",
+          "deviceSource": 10944768
+        },
+        {
+          "name": "active-3-premium-global-1",
+          "deviceSource": 10944769
+        },
+        {
+          "name": "active-3-premium-global-2",
+          "deviceSource": 10944771
+        },
+        {
+          "name": "active-3-premium-global-3",
+          "deviceSource": 10948867
+        },
+        {
+          "name": "active-2-round-cn-1",
+          "deviceSource": 8913152
+        },
+        {
+          "name": "active-2-round-global-1",
+          "deviceSource": 8913153
+        },
+        {
+          "name": "active-2-round-global-2",
+          "deviceSource": 8913155
+        },
+        {
+          "name": "active-2-round-global-3",
+          "deviceSource": 8913159
+        },
+        {
+          "name": "active-2-round-cn-2",
+          "deviceSource": 10092800
+        },
+        {
+          "name": "active-2-round-global-4",
+          "deviceSource": 10092801
+        },
+        {
+          "name": "active-2-round-global-5",
+          "deviceSource": 10092803
+        },
+        {
+          "name": "active-2-round-global-6",
+          "deviceSource": 10092807
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "vi-VN": {
+      "appName": "Chỉ đường"
+    },
+    "en-US": {
+      "appName": "BandNav"
+    }
+  },
+  "defaultLanguage": "vi-VN"
+}
