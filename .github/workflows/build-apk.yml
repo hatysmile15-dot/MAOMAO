@@ -1,0 +1,27 @@
+name: Build BandNav Android APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Build Debug APK
+        run: |
+          ANDROID_DIR=$(find . -maxdepth 3 -type d -name "android-companion" | head -n 1)
+          cd "$ANDROID_DIR"
+          gradle assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/BandNav-Amazfit-Android.apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BandNav-Amazfit-APK
+          path: BandNav-Amazfit-Android.apk
